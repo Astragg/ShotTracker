@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Maskable safe zone: art stays within the central ~80% -->
+  <rect width="512" height="512" rx="96" fill="#121212"/>
+  <!-- subtle green glow ring -->
+  <circle cx="256" cy="256" r="150" fill="#00e676" opacity="0.18"/>
+  <!-- basketball -->
+  <circle cx="256" cy="256" r="132" fill="#ff7b2e"/>
+  <g fill="none" stroke="#121212" stroke-width="9" stroke-linecap="round">
+    <circle cx="256" cy="256" r="132"/>
+    <line x1="256" y1="124" x2="256" y2="388"/>
+    <line x1="124" y1="256" x2="388" y2="256"/>
+    <path d="M150 140 A 180 180 0 0 1 150 372"/>
+    <path d="M362 140 A 180 180 0 0 0 362 372"/>
+  </g>
+</svg>
